@@ -497,6 +497,7 @@ International Organization for Standardization. (n.d.). *Quality management prin
 4. Open the extracted project folder.
 5. Double-click `index.html`.
 6. The project opens in a modern browser.
+7. On first open with no existing ClientFlow browser records, the bundled demo data loads automatically.
 
 Keep the `assets` folder alongside `index.html`.
 
@@ -557,7 +558,7 @@ They are stored in:
 
 `~/clientflow-research-fixtures/`
 
-These local fixture files are not included in the current GitHub repository.
+The 100-client and 800-task CSV dataset is included in this GitHub repository under `data/`. Other local research fixtures remain outside the repository.
 
 The analytical table can be reproduced directly from the stated assumptions without timing data.
 
@@ -569,6 +570,10 @@ client-onboarding-workflows/
 |-- index.html
 |-- README.md
 |-- .gitignore
+|-- data/
+|   |-- scale-100-clients.csv
+|   |-- scale-100-tasks.csv
+|
 |
 |-- assets/
     |-- css/
@@ -579,6 +584,7 @@ client-onboarding-workflows/
         |-- tasks.js
         |-- checklists.js
         |-- reports.js
+        |-- demo-seed.js
 ```
 
 ### Appendix F — Academic Submission Checklist
@@ -601,3 +607,34 @@ client-onboarding-workflows/
 **Project repository:**
 
 https://github.com/nabid-anzum/client-onboarding-workflows
+
+### Appendix G — Bundled Demonstration Dataset (Version 0.7)
+
+The GitHub source repository contains the complete fictional
+demonstration dataset:
+
+- `data/scale-100-clients.csv` — 100 fictional client records.
+- `data/scale-100-tasks.csv` — 800 linked onboarding tasks.
+- `assets/js/demo-seed.js` — offline automatic initialization.
+
+When the application is opened in a browser that has no existing
+ClientFlow storage records, the demo initializer populates the
+browser with the bundled dataset before the application loads.
+
+No manual CSV import, backend server, internet connection, or
+additional software installation is required for initialization.
+
+Existing browser records are preserved rather than overwritten.
+The initializer runs only when both ClientFlow storage keys
+are absent.
+
+The bundled data is fictional and is intended for academic
+demonstration. It is not a shared multi-user database.
+Subsequent edits remain local to each visitor's browser.
+
+Browsers that restrict localStorage for `file://` pages may
+prevent persistent initialization. Use a browser permitting
+local file storage for the intended offline demonstration.
+
+The 77.8% efficiency figure elsewhere in this report remains
+a theoretical action-count comparison, not a timed benchmark.

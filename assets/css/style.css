@@ -701,3 +701,17 @@ footer {
     border-color: #fecaca;
     color: #b91c1c;
 }
+
+/* University demonstration: analytical comparison */
+.efficiency-highlights {
+    margin: 18px 0 22px;
+}
+.efficiency-table {
+    min-width: 630px;
+}
+#report-efficiency-model strong {
+    color: var(--text);
+}
+#report-efficiency-model .efficiency-highlights strong {
+    color: var(--primary);
+}

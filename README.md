@@ -4,7 +4,7 @@ Streamlining Client Onboarding Workflows in Digital IT Agencies:
 An Operational Excellence Perspective
 
 ## Version
-0.5 - Operational Reports and Backup.
+0.6 - Bulk CSV Client and Task Import.
 
 ## Technologies
 - HTML5
@@ -95,3 +95,42 @@ Export and save your JSON backup before clearing browser data, switching
 computers, moving the project folder, or changing browsers. CSV files do not
 contain enough information to restore the application; use JSON for backups.
 Neither source backups nor GitHub contain the browser's localStorage records.
+
+## Version 0.6 - Bulk CSV Client and Task Import
+
+The Reports & Data module now includes append-only CSV imports.
+
+### Features
+- Import multiple clients and tasks from CSV files
+- Download sample CSV templates
+- Preview the number of new and duplicate records
+- Validate required fields, dates, statuses, and priorities
+- Match task clientEmail to existing or newly imported clients
+- Skip duplicate clients and tasks
+- Preserve existing records without replacing them
+- Reload dashboard and reports after successful import
+
+### Import procedure
+1. Export a JSON backup of existing records.
+2. Download the client and task CSV templates.
+3. Prepare CSV files using the demonstrated columns.
+4. Open Reports & Data > Bulk Import.
+5. Choose one or both CSV files.
+6. Select Preview Import and review the results.
+7. Select Append New Records to confirm the import.
+
+### Limits
+- Maximum 2 MB per CSV file
+- Maximum 2,000 client rows per import
+- Maximum 5,000 task rows per import
+- Total storage remains limited by the browser
+
+### Duplicate rules
+Clients are matched by email and company.
+Tasks are matched by client, title, owner, and due date.
+Ambiguous client email matches are rejected.
+
+### Academic evaluation
+Bulk importing and standardized task generation will be
+evaluated against a defined manual onboarding workflow.
+Measured findings will be added to the project paper.

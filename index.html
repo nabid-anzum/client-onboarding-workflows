@@ -547,6 +547,75 @@
         <p id="report-empty" class="small-text" hidden>No clients yet. Add a client to populate this report.</p>
     </article>
 
+    <article class="panel report-section" id="report-efficiency-model">
+        <h2>Operational Efficiency Comparison</h2>
+        <p>
+            Analytical comparison of manual onboarding setup
+            with ClientFlow checklist generation.
+            These are modeled action counts, not measured timings.
+        </p>
+
+        <div class="task-mini-grid efficiency-highlights">
+            <div>
+                <strong>9</strong>
+                <span>Manual setup actions per client</span>
+            </div>
+            <div>
+                <strong>2</strong>
+                <span>ClientFlow setup actions per client</span>
+            </div>
+            <div>
+                <strong>77.8%</strong>
+                <span>Modeled reduction in setup actions</span>
+            </div>
+        </div>
+
+        <div class="table-wrap">
+            <table class="efficiency-table">
+                <thead>
+                    <tr>
+                        <th>Clients</th>
+                        <th>Manual Actions</th>
+                        <th>ClientFlow Actions</th>
+                        <th>Actions Avoided</th>
+                        <th>Reduction</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>10</td>
+                        <td>90</td>
+                        <td>20</td>
+                        <td>70</td>
+                        <td>77.8%</td>
+                    </tr>
+                    <tr>
+                        <td>50</td>
+                        <td>450</td>
+                        <td>100</td>
+                        <td>350</td>
+                        <td>77.8%</td>
+                    </tr>
+                    <tr>
+                        <td>100</td>
+                        <td>900</td>
+                        <td>200</td>
+                        <td>700</td>
+                        <td>77.8%</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <p class="small-text">
+            Assumptions: manual setup requires one client form and
+            eight task forms per client (9 actions). ClientFlow
+            requires one client form and one checklist-generation
+            command (2 actions). Individual field entries, CSV
+            preparation, validation and actual delivery are excluded.
+            This model does not establish real time savings.
+        </p>
+    </article>
     <article class="panel report-section">
         <h2>Download Your Data</h2>
         <p>JSON backs up both clients and tasks for later restoration. CSV files are for spreadsheet review and cannot be imported back into ClientFlow.</p>

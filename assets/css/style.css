@@ -671,3 +671,33 @@ footer {
 .report-message { color:#166534; font-size:14px; margin-top:12px; }
 .report-message.error { color:#b91c1c; }
 .report-stats { margin-bottom:24px; }
+
+/* Version 0.6: bulk CSV import */
+
+#bulk-import-panel .form-grid {
+    margin-top: 20px;
+}
+
+.bulk-help {
+    margin-top: 18px;
+    font-size: 13px;
+    color: var(--muted);
+}
+
+.bulk-preview {
+    margin: 20px 0;
+    padding: 15px;
+    border: 1px solid #bfdbfe;
+    background: #eff6ff;
+    border-radius: 9px;
+    color: #1d4ed8;
+    font-size: 13px;
+    white-space: pre-line;
+    overflow-wrap: anywhere;
+}
+
+.bulk-preview.bulk-error {
+    background: #fef2f2;
+    border-color: #fecaca;
+    color: #b91c1c;
+}

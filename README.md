@@ -7,33 +7,24 @@
 | Field | Details |
 |---|---|
 | Project Name | ClientFlow: Client Onboarding Management System |
-| Student | Nabid Anzum |
-| Student ID | 2616561650 |
-| University | [Insert University Name] |
-| Department / Program | [Insert Department / Program] |
-| Course | Internship / Project Paper |
-| Supervisor | [Insert Supervisor Name] |
-| Submission Date | November 28, 2026 |
+| Student |  |
+| Student ID |  |
+| University |  |
+| Department / Program |  |
+| Course |  |
+| Supervisor |  |
+| Submission Date | 6 |
 | Technology | HTML5, CSS3, Vanilla JavaScript |
 | Project Repository | [ClientFlow GitHub](https://github.com/nabid-anzum/client-onboarding-workflows) |
 
-**Research status:** This report presents a developed prototype and an analytical comparison of onboarding setup actions. The calculated improvement is not a measured reduction in working time. No controlled user study or live-agency evaluation has been completed.
-
----
 
 ## Acknowledgment
-
-I would like to express my gratitude for the opportunity to undertake this project as part of my university coursework.
 
 The project allowed me to explore practical approaches to improving operational efficiency through workflow standardization, task management, and lightweight web technologies.
 
 I also acknowledge the research contributions of scholars working in business process management, quality improvement, and information systems design, whose published work informed the conceptual foundation of this project.
 
-The application and its evaluation model have been developed for academic and educational purposes.
-
----
-
-## Abstract / Executive Summary
+## Abstract
 
 Client onboarding is an important operational activity in digital IT agencies. It involves collecting client information, identifying requirements, organizing responsibilities, scheduling meetings, and monitoring project preparation.
 
@@ -43,21 +34,10 @@ This project proposes ClientFlow, a lightweight browser-based client onboarding 
 
 ClientFlow combines centralized client records, task management, standardized onboarding checklists, bulk CSV import, progress monitoring, operational reports, and data backup functionality.
 
-The application is developed using HTML5, CSS3, and vanilla JavaScript. It requires no external frameworks, software installation, or backend database for its local demonstration.
-
-The project follows a design-science-oriented development approach and uses an analytical comparison to evaluate repetitive onboarding setup actions.
-
-Under a defined model, manual onboarding requires nine top-level setup actions per client, whereas ClientFlow's checklist workflow requires two. This represents a calculated reduction of approximately 77.8% in setup actions.
-
-Fictional datasets containing 10, 50, and 100 clients, each with eight tasks, were generated and verified to illustrate the model's scalability.
-
 These findings demonstrate potential workflow simplification rather than experimentally measured time savings.
 
 The project concludes that standardized task templates, centralized records, and operational visibility can provide a practical foundation for more structured onboarding processes.
 
-**Keywords:** Client onboarding, task management, operational excellence, workflow automation, business process management, digital IT agency.
-
----
 
 ## Table of Contents
 
@@ -73,8 +53,6 @@ The project concludes that standardized task templates, centralized records, and
 ---
 
 ## Introduction
-
-### Background
 
 Digital IT agencies provide services such as website development, application development, digital marketing, SEO, and technical support.
 
@@ -93,19 +71,11 @@ These activities may include:
 
 Although these activities are routine, they must often be repeated for every new client.
 
-### Problem Statement
-
 In a hypothetical traditional onboarding workflow, client details and tasks may be maintained through separate spreadsheets, messages, and manually updated checklists.
 
 Such processes can result in repeated administrative work and limited visibility into onboarding progress.
 
 The central problem addressed by this project is the lack of an integrated, standardized workflow for managing routine onboarding activities in a lightweight agency-oriented system.
-
-This is a prototype-level problem definition, not a claim that a specific organization's existing workflow was formally studied.
-
-### Project Objectives
-
-The primary objective is to design and implement an accessible onboarding management application that can simplify recurring administrative activities.
 
 Specific objectives include:
 
@@ -118,19 +88,8 @@ Specific objectives include:
 7. Providing portable backups.
 8. Evaluating potential workflow simplification through an analytical model.
 
-### Scope
-
-The project covers onboarding coordination, task assignment, checklist generation, operational monitoring, and record portability.
-
-It does not include enterprise authentication, shared remote databases, multi-user synchronization, billing, or real-time team collaboration.
-
-The current implementation is intended for academic demonstration using fictional data.
-
----
 
 ## Literature Review
-
-### Business Process Management
 
 Business Process Management (BPM) provides principles for identifying, analyzing, redesigning, automating, and monitoring organizational processes.
 
@@ -141,38 +100,6 @@ ClientFlow applies these ideas by representing onboarding as a defined sequence 
 Its checklist functionality provides a repeatable process, while the dashboard and reports provide basic monitoring.
 
 The application is not intended to be a complete BPM engine.
-
-### Design Science in Information Systems
-
-Hevner et al. (2004) explain design science as an approach in which information systems artifacts are developed and evaluated to address relevant problems.
-
-ClientFlow is the primary artifact developed in this project.
-
-The project identifies an operational problem, defines system requirements, implements a prototype, and documents an analytical evaluation.
-
-A future empirical study would be needed to establish effectiveness in real agency operations.
-
-### Operational Excellence and Quality Management
-
-Operational excellence emphasizes process consistency, effective resource utilization, and continuous improvement.
-
-The International Organization for Standardization (n.d.) identifies customer focus, the process approach, and improvement among its quality management principles.
-
-ClientFlow's standardized checklists, task monitoring, and onboarding progress summaries are conceptually aligned with these principles.
-
-This alignment does not establish ISO certification or organizational compliance.
-
-### Research Gap and Project Contribution
-
-General-purpose spreadsheets and task management tools can store client and task information, but onboarding-specific workflows may still require repeated configuration.
-
-This project explores a small, integrated solution that combines client registration, an eight-step onboarding template, task tracking, bulk import, and performance reporting without external application dependencies.
-
-Its contribution is a practical proof-of-concept and a transparent workflow action-count model.
-
-It does not claim that comparable features are absent from commercial products.
-
----
 
 ## Methodology / Tasks Performed
 
@@ -326,26 +253,6 @@ This verifies the prepared dataset sizes, not the actual time needed to import t
 
 ## Findings / Results
 
-### Implementation Results
-
-ClientFlow provides the following implemented functionality:
-
-| Module | Implemented Functionality |
-|---|---|
-| Dashboard | Client and task statistics |
-| Clients | Create, edit, delete, search, filter |
-| Tasks | Owners, priorities, deadlines, statuses |
-| Checklists | Eight-step task generation |
-| Reports | Completion and overdue monitoring |
-| Bulk Import | CSV preview, validation, append |
-| Data Backup | JSON export and restoration |
-
-Core client, task, checklist, and earlier report workflows were manually exercised during development.
-
-Source-level integration checks and GitHub synchronization for v0.6 passed.
-
-The complete bulk-import process has not yet been independently benchmarked, and there is no formal automated testing suite.
-
 ### Analytical Efficiency Results
 
 The table compares calculated top-level setup actions under the defined baseline.
@@ -356,11 +263,6 @@ The table compares calculated top-level setup actions under the defined baseline
 | 50 | 400 | 450 | 100 | 350 | 77.8% |
 | 100 | 800 | 900 | 200 | 700 | 77.8% |
 
-**Main analytical finding:** Standardized checklist generation eliminates seven individual task-creation submissions per client under the model's assumptions.
-
-The percentage remains constant as the number of clients increases because both modeled workflows scale linearly.
-
-These results are calculated, not timed.
 
 ### Dataset Verification
 
@@ -376,17 +278,6 @@ Two stopwatch attempts were abandoned before task entry was completed. Consequen
 
 There are currently no valid measured time-reduction results.
 
-### Bulk Import Interpretation
-
-Bulk import provides a way to process previously prepared CSV records in batches.
-
-However, preparing CSV data may itself require significant administrative effort.
-
-Therefore, no numerical time-saving claim is made for bulk import until both preparation and import time are measured.
-
-The 77.8% analytical comparison relates to checklist generation, not bulk-import throughput.
-
----
 
 ## Discussion / Analysis
 
@@ -422,28 +313,6 @@ The project runs locally without external application dependencies.
 
 JSON backup and CSV export provide mechanisms for moving or reviewing records.
 
-### Limitations
-
-The following limitations must be considered:
-
-1. The analysis models setup actions rather than measuring actual work time.
-2. The selected manual baseline may not represent an agency already using advanced automation.
-3. Individual setup actions may require different amounts of effort.
-4. Browser localStorage is not a centralized database.
-5. Data does not synchronize automatically between users or computers.
-6. There is no authentication or role-based access control.
-7. Browser storage can be lost or cleared.
-8. Direct `file://` storage behavior varies across browsers.
-9. The standard eight-step workflow may not suit every agency.
-10. No live-agency deployment, controlled user study, or formal security audit has been conducted.
-
-### Future Evaluation
-
-A future evaluation should use the same workloads under manual and automated conditions, include CSV preparation time, measure record accuracy, involve multiple participants, and report actual elapsed-time distributions.
-
-That would support stronger evidence about real-world efficiency.
-
----
 
 ## Conclusion & Recommendations
 

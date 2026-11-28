@@ -15,7 +15,7 @@
 <header class="header">
     <div class="header-inner">
         <div class="brand">Client<span>Flow</span></div>
-        <div class="header-right">Agency Operations | v0.5</div>
+        <div class="header-right">Agency Operations | v0.6</div>
     </div>
 </header>
 
@@ -557,6 +557,73 @@
         </div>
     </article>
 
+    <article class="panel report-section" id="bulk-import-panel">
+        <h2>Bulk Import — Add Clients and Tasks (CSV)</h2>
+        <p>
+            Append multiple clients and tasks without deleting existing
+            records. Upload one or both CSV files. Tasks are linked to
+            clients using their email addresses.
+        </p>
+
+        <div class="form-grid">
+            <div class="field">
+                <label for="bulk-clients-file">
+                    Clients CSV (Optional)
+                </label>
+                <input id="bulk-clients-file" type="file"
+                       accept=".csv,text/csv">
+            </div>
+
+            <div class="field">
+                <label for="bulk-tasks-file">
+                    Tasks CSV (Optional)
+                </label>
+                <input id="bulk-tasks-file" type="file"
+                       accept=".csv,text/csv">
+            </div>
+        </div>
+
+        <p class="bulk-help">
+            Dates must use YYYY-MM-DD. Service types, stages,
+            priorities, and statuses must match the CSV templates.
+            Tasks must reference a unique client email.
+        </p>
+
+        <div class="report-actions">
+            <button type="button" class="btn btn-secondary"
+                    id="bulk-download-clients">
+                Download Clients CSV Template
+            </button>
+
+            <button type="button" class="btn btn-secondary"
+                    id="bulk-download-tasks">
+                Download Tasks CSV Template
+            </button>
+        </div>
+
+        <div class="report-actions">
+            <button type="button" class="btn btn-primary"
+                    id="bulk-import-preview-button">
+                Preview Import
+            </button>
+
+            <button type="button" class="btn btn-secondary"
+                    id="bulk-import-apply" disabled>
+                Append New Records
+            </button>
+        </div>
+
+        <p id="bulk-import-preview" class="bulk-preview"
+           role="status" aria-live="polite">
+            Select CSV files to begin.
+        </p>
+
+        <p class="bulk-help">
+            Existing clients and tasks will not be replaced.
+            Duplicate rows are skipped. Invalid rows stop the
+            entire import. Export a JSON backup before importing.
+        </p>
+    </article>
     <article class="panel report-section">
         <h2>Restore a JSON Backup</h2>
         <p><strong>Important:</strong> importing will replace all clients and tasks currently stored in this browser. Export and verify a backup first. It will not change your source code.</p>
